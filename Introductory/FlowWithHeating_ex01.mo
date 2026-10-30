@@ -41,7 +41,7 @@ equation
     Line(points = {{50, 10}, {70, 10}}, color = {0, 127, 255}, thickness = 0.5));
   annotation(
     experiment(StartTime = 0, StopTime = 50, Tolerance = 1e-06, Interval = 0.1),
-    __OpenModelica_simulationFlags(lv = "LOG_STATS", outputFormat = "mat", s = "dassl"),
+    __OpenModelica_simulationFlags(lv = "LOG_STATS", s = "dassl"),
   Diagram(coordinateSystem(extent = {{-100, -100}, {120, 100}})),
   __OpenModelica_commandLineOptions = "");
 end FlowWithHeating_ex01;

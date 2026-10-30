@@ -1,8 +1,10 @@
 FlowWithHeating_ex03
+FlowWithHeating_ex04
+FlowWithHeatingAndDistro_ex01
 CoolingSystem_ex01
+CoolingSystem_ex02
 FuelSupplySys_ex01
 HotWaterSplySys_ex01
-CoolingSystem_ex02
 InverseConstraint_ex01
 AddHeat_inverse_ex01
 Boiler_SpecifiedT_ex01
